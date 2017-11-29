@@ -17,6 +17,7 @@ Then the code itself can be installed by the following command:
 ```
 conda install -c mancellin capytaine
 ```
+All the necessary code from Nemoh is already included into Capytaine.
 
 Try to download and run for example [this script](https://raw.githubusercontent.com/mancellin/capytaine/master/examples/cylinder.py).
 
