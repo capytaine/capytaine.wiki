@@ -1,19 +1,21 @@
 # For users (installing the binaries)
 
 ## On Linux
-The easiest way to install the package is through [Conda](https://conda.io).
-Download and install the [Anaconda distribution](https://www.anaconda.com/download/) or its lightweight counterpart [Miniconda](https://conda.io/miniconda.html).
+The easiest way to install the package is through [Conda](https://conda.io).  
+Download and install the [Anaconda distribution](https://www.anaconda.com/download/) or its lightweight counterpart [Miniconda](https://conda.io/miniconda.html).  
 Capytaine requires **Python 3.6**.
 
 Once Conda has been installed, run the following command in a terminal to install dependencies:
 ```
 conda install -c conda-forge matplotlib vtk
+conda install -c mancellin meshmagick
 ```
-(They are used for the display of the mesh and the results of the computation. They should become optional in the future.)
+Matplotlib and Vtk are used for the display of the mesh and the results of the computation. (They should become optional in the future.)  
+The other dependency is a fork of [Meshmagick](https://github.com/LHEEA/meshmagick) updated for Python 3.
 
 Then the code itself can be installed by the following command:
 ```
-conda install -c mancellin meshmagick capytaine
+conda install -c mancellin capytaine
 ```
 
 Try to download and run for example [this script](https://raw.githubusercontent.com/mancellin/capytaine/master/examples/cylinder.py).
@@ -26,9 +28,10 @@ If you are Mac-savvy and would like to help me building and testing Mac binaries
 
 # For developers
 
-* It is recommended to use a [conda environment](https://conda.io/docs/user-guide/tasks/manage-environments.html) with Python 3.6.
+* It is recommended to use a [conda environment](https://conda.io/docs/user-guide/tasks/manage-environments.html).
+Capytaine requires **Python 3.6**.
 
-* Install the other dependencies of Capytaine.
+* Install the dependencies of Capytaine.
 ```
 conda install numpy
 conda install -c conda-forge matplotlib vtk
