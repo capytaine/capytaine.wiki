@@ -54,3 +54,4 @@ Re-run this command to recompile the code if you change one of the Fortran files
 ```
 pip install -e .
 ```
+(This last two commands are included into the `Makefile` of the main directory. They can be run by `make develop`. The command `make clean` delete the binaries.)
