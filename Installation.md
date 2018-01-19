@@ -1,6 +1,6 @@
 # For users (installing the binaries)
 
-## On Linux
+## On Windows or Linux
 The easiest way to install the package is through [Conda](https://conda.io).  
 Download and install the [Anaconda distribution](https://www.anaconda.com/download/) or its lightweight counterpart [Miniconda](https://conda.io/miniconda.html).  
 Capytaine requires **Python 3.6**.
@@ -20,9 +20,6 @@ conda install -c mancellin capytaine
 All the necessary code from Nemoh is already included into Capytaine.
 
 Try to download and run for example [this script](https://raw.githubusercontent.com/mancellin/capytaine/master/examples/cylinder.py).
-
-## On Windows
-The same procedure as for Linux should be available soon.
 
 ## On Mac
 If you are Mac-savvy and would like to help me building and testing Mac binaries, please let me know!
