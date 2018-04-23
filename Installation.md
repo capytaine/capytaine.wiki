@@ -5,20 +5,25 @@ The easiest way to install the package is through [Conda](https://conda.io).
 Download and install the [Anaconda distribution](https://www.anaconda.com/download/) or its lightweight counterpart [Miniconda](https://conda.io/miniconda.html).  
 Capytaine requires **Python 3.6**.
 
-Once Conda has been installed, run the following command in a terminal to install dependencies:
+Once Conda has been installed, run the following command in a terminal to install a dependency:
 ```
-conda install -c conda-forge matplotlib vtk
 conda install -c mancellin meshmagick
 ```
-Matplotlib and Vtk are used for the display of the mesh and the results of the computation. (They should become optional in the future.)  
-The other dependency is a fork of [Meshmagick](https://github.com/LHEEA/meshmagick) updated for Python 3.
+This is a fork of [Meshmagick](https://github.com/LHEEA/meshmagick) updated for Python 3 and Capytaine.
 
 Then the code itself can be installed by the following command:
 ```
 conda install -c mancellin capytaine
 ```
-All the necessary code from Nemoh is already included into Capytaine.
 
+All the required dependencies should be automatically installed with the previous command.
+In case you get an error message because of a missing module, you can try running
+```
+conda install attrs numpy scipy pandas xarray matplotlib vtk
+```
+to install them all manually.
+
+All the necessary code from Nemoh is already included into Capytaine.
 Try to download and run for example [this script](https://raw.githubusercontent.com/mancellin/capytaine/master/examples/cylinder.py).
 
 ## On Mac
@@ -32,7 +37,6 @@ Capytaine requires **Python 3.6**.
 * Install the dependencies of Capytaine.
 ```
 conda install numpy
-conda install -c conda-forge matplotlib vtk
 conda install -c mancellin meshmagick
 ```
 
